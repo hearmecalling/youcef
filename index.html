@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Youcef's</title>
+    <style>
+
+    </style>
+    <script src="https://kit.fontawesome.com/e97423d171.js" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body class="bg-red-900">
+    <nav class="flex justify-between text-red-900 bg-orange-100 max-sm:px-8 max-sm:py-4 px-16 py-6 items-center">
+        <a href="index.html" class="font-bold text-3xl max-sm:text-2xl logo">Youcef's</a>
+        <ul class="flex gap-12 font-semibold">
+            <li><a class="group relative max-md:hidden" href="index.html">Home
+                <span class="absolute left-0 top-6 w-0 h-1 bg-red-900 transition-all duration-300 group-hover:w-full group-active:w-full rounded-full"></span>
+            </a></li>
+            <li><a class="group relative max-md:hidden" href="#best">The Best
+                <span class="absolute left-0 top-6 w-0 h-1 bg-red-900 transition-all duration-300 group-hover:w-full group-active:w-full rounded-full"></span>
+            </a></li>
+            <li><a class="group relative max-md:hidden" href="#footer">About Me
+                <span class="absolute left-0 top-6 w-0 h-1 bg-red-900 transition-all duration-300 group-hover:w-full group-active:w-full rounded-full"></span>
+            </a></li>
+        </ul>
+        <a href="https://open.spotify.com/playlist/7s0O3HkKfTIEnUYLD8KKLZ?si=f013992a833e4ecf" class="font-bold drop-shadow-2xl/50 active:bg-red-950 active:text-orange-100 border-2 rounded-full px-8 hover:bg-red-900 hover:text-orange-100 hover:border-red-900 hover:scale-110 transition duration-300 max-sm:px-4 py-2">Play Now</a>
+    </nav>
+    <main>
+        <div class="flex max-md:flex-col justify-between px-16 items-center py-28 max-md:px-8 max-sm:px-4 max-md:py-16 border-b-2 border-b-orange-100">
+            <div class="max-md:mb-24">
+                <h1 class="text-orange-100 mb-8 text-5xl font-bold drop-shadow-2xl/50 max-xl:text-4xl max-lg:text-3xl">The perfect playlist<br> if you're <span  id="element" class="italic font-serif"></span></h1>
+                <h2 class="text-base mb-12 max-xl:text-sm text-orange-100 drop-shadow-2xl/50 max-lg:text-xs">Stop listening to shity songs and save your ears with our playlist.<br>Trust the order!</h2>
+                <div class="flex items-center justify-between"> 
+                    <a href="https://open.spotify.com/playlist/7s0O3HkKfTIEnUYLD8KKLZ?si=f013992a833e4ecf" class="font-bold  max-lg:text-sm border-2 max-xl:text-base hover:scale-110 rounded-full drop-shadow-2xl/75 border-orange-100 active:bg-red-950 text-orange-100 px-12 text-center text-lg hover:text-red-900 hover:border-orange-100 hover:bg-orange-100 transition duration-300 py-3">Play Now</a>
+                    <i class="fa-brands fa-spotify max-2xl:hidden max-sm:block text-orange-100 text-5xl"></i>
+                    <i class="fa-solid fa-circle-play max-2xl:hidden max-sm:block text-orange-100 text-5xl"></i>
+
+                </div>
+            </div>
+            <div class="relative">
+                <img src="img/Frame 2.png" class="absolute max-[1465px]:w-70 max-[1100px]:w-60 max-lg:hidden max-[1465px]:right-110 max-[1300px]:right-190 max-[1300px]:rotate-6 drop-shadow-2xl/75 w-80 z-20 right-140 top-120 rotate-12 max-sm:block max-sm:top-125 max-sm:right-20 max-sm:w-70 max-sm:-z-10 " alt="">
+                <img src="img/Frame 1 (1).png" class="absolute max-[1465px]:w-70 max-[1100px]:w-60 max-lg:hidden max-[1465px]:right-110 drop-shadow-2xl/75 w-80 z-20  right-140 top-50 max-[1300px]:rotate-12 -rotate-8  max-[1250px]:top-3 max-sm:block max-sm:-top-10 max-sm:left-40 max-sm:w-70 max-sm:z-10 " alt="">
+                <img src="img/Frame 1 (2).png" class="absolute max-[1465px]:w-70 max-[1100px]:w-60 max-lg:hidden max-[1465px]:right-110 drop-shadow-2xl/75 w-80 z-20 right-140 top-88 rotate-8 max-[1300px]:right-160 max-[1300px]:rotate-6 max-sm:block max-sm:top-120 max-sm:-rotate-12 max-sm:left-40 max-sm:w-70 max-sm:-z-10 max-[1250px]:top-120 max-[1250px]:right-90  " alt="">
+                <img src="img/Frame 1.png" class="absolute max-[1465px]:w-70 max-[1100px]:w-60 max-lg:hidden max-[1465px]:right-110 drop-shadow-2xl/75 right-140 top-12 -rotate-12 w-80  z-20 max-[1300px]:right-190 max-[1300px]:top-3 max-sm:block max-sm:-top-20 max-sm:right-20 max-sm:w-70 max-sm:-z-10  " alt="">
+                <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/playlist/7s0O3HkKfTIEnUYLD8KKLZ?utm_source=generator" class="w-130 max-[1465px]:w-100 max-lg:w-96  drop-shadow-2xl/75 max-md:w-96 max-sm:z-50 max-sm:w-80" height="500" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+            </div>
+        </div>
+        <div id="best" class="py-32 max-xl:px-40 max-xl:py-24 max-lg:px-24 max-lg:py-12 max-sm:px-8 px-52 border-b-2 border-b-orange-100">
+            <h1 class="text-orange-100 mb-32 max-sm:mb-20 text-5xl max-xl:text-4xl font-bold drop-shadow-2xl/50 text-center" >The Best Trophie</h1>
+            <div class="flex max-lg:flex-col justify-between items-center gap-16">
+                <div class="flex flex-col items-center">
+                    <h1 class="text-orange-100 max-xl:text-3xl font-serif italic mb-8 text-4xl text-center font-bold drop-shadow-2xl/50">The Best Song</h1>
+                    <img src="img/90e9730ffe830dd7077b3a0fc60251ba.jpg" class="rounded-4xl border-2 w-400 max-xl:w-400 border-orange-100 drop-shadow-2xl/50 max-lg:w-100" alt="">
+                    
+                </div>
+                <div>
+                    <h2 class="text-orange-100 mb-8 text-4xl max-xl:text-3xl font-bold text-center drop-shadow-2xl/50">November Rain - Guns 'N Roses</h2>
+                    <p class="text-base mb-12 max-xl:text-sm text-orange-100 drop-shadow-2xl/50">Clocking in at almost 9 minutes, “November Rain” features Rose’s desperate vocal and heartfelt piano. A depressing autumn tale of lost love, Slash’s inspired soaring guitar solos and the band’s dramatic dynamics over a crescendo of a swirling string section backed by a powerful choir make the song an instant classic.</p>
+                    <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/track/3YRCqOhFifThpSRFJ1VWFM?utm_source=generator" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+                </div>
+            </div>
+        </div>
+    </main>
+    <footer id="footer" class="flex justify-between max-md:px-4 max-sm:px-2 text-red-900 bg-orange-100 px-16 max-lg:px-8 py-6 items-center">
+                <a href="index.html" class="font-bold max-md:text-xl max-sm:text-lg text-3xl logo max-lg:text-2xl">Youcef's</a>
+        <ul class="flex items-center mx-2 text-center max-sm:gap-2  gap-12 max-lg:gap-6 max-md:gap-4 max-md:text-xs font-semibold max-lg:text-sm">
+            <li><a class="group max-[420px]:hidden relative" href="index.html">Home
+                <span class="absolute left-0 top-6 w-0 h-1 bg-red-900 transition-all duration-300 group-hover:w-full group-active:w-full rounded-full"></span>
+            </a></li>
+            <li><a class="group relative" href="#best">The Best
+                <span class="absolute left-0 top-6 w-0 h-1 bg-red-900 transition-all duration-300 group-hover:w-full group-active:w-full rounded-full"></span>
+            </a></li>
+            <li><a class="group relative" href="https://open.spotify.com/playlist/7s0O3HkKfTIEnUYLD8KKLZ?si=f013992a833e4ecf">Get the Playlist
+                <span class="absolute left-0 top-6 w-0 h-1 bg-red-900 transition-all duration-300 group-hover:w-full group-active:w-full rounded-full"></span>
+            </a></li>
+            <li><a class="group relative" href="https://youcefdw.github.io/tasktideproject.github.io/">Previous Work
+                <span class="absolute left-0 top-6 w-0 h-1 bg-red-900 transition-all duration-300 group-hover:w-full group-active:w-full rounded-full"></span>
+            </a></li>
+        </ul>
+        <div class="flex items-center max-sm:gap-4 gap-8">
+            <a href="https://www.instagram.com/you.xef_/"><i class="fa-brands fa-instagram text-4xl  max-md:text-xl  max-lg:text-2xl hover:scale-110 transition duration-300 active:scale-110"></i></a>
+            <a href="https://www.tiktok.com/@jo.art_"><i class="fa-brands fa-tiktok text-4xl max-lg:text-2xl max-md:text-xl  hover:scale-110 transition duration-300 active:scale-110"></i></a>
+        </div>
+    </footer >
+    <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+    <script>
+        var typed = new Typed('#element', {
+            strings: ["sad", "happy","alone","in love","heartbroken"],
+            typeSpeed: 150,
+            backSpeed:150,
+            loop:true
+        });
+  </script>
+
+</body>
+</html>
